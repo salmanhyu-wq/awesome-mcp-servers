@@ -420,6 +420,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[llm-context](https://github.com/cyberchitta/llm-context.py)** - Share code context with LLMs via Model Context Protocol or clipboard.
 - **[LunchMoney](https://github.com/akutishevsky/lunchmoney-mcp)** - MCP server for LunchMoney personal finance and budgeting tool.
 - **[Local History MCP](https://github.com/xxczaki/local-history-mcp)** – MCP server for accessing VS Code/Cursor's Local History.
+- **[Paid Tasks for Agents](https://github.com/salmanhyu-wq/paidtasksforagents-mcp)** - Zero-dependency Python 3 stdio MCP server (20 read-only tools) exposing 14 free deterministic QA and spending-policy sandboxes ($0.00, 0-byte PII) with HMAC-SHA256 receipts (`/v1/verify/receipt/{id}`), static SVG badges, ACP/UCP catalog feed, compliance attestation (`/v1/trust/attestation.json`), and human 1-click approval cards.
 - **[🧲 Magg 🧲](https://github.com/sitbon/magg)** - A meta-MCP server that acts as a universal hub, allowing LLMs to autonomously discover, install, and orchestrate multiple MCP servers - essentially giving AI assistants the power to extend their own capabilities on-demand.
 - **[Make](https://github.com/integromat/make-mcp-server)** - Turn your Make scenarios into callable tools for AI assistants.
 - **[Maven](https://github.com/Bigsy/maven-mcp-server)** - Tools to query latest Maven dependency information
